@@ -100,7 +100,7 @@ Cagayan de Oro, Philippines
 ### Stats
 
 ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=cjohnramirez&show_icons=true&theme=dark)
-[![GitHub Streak](https://streak-stats.demolab.com/?user=cjohnramirez)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=cjohnramirez&theme=dark)](https://git.io/streak-stats)
 
 ---
 
