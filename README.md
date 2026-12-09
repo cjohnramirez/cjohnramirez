@@ -28,8 +28,8 @@ Cagayan de Oro, Philippines
 
 | Project | Summary | Stack |
 | :-- | :-- | :-- |
-| **[TrailVenture](https://trailventure.jcrdev.me)** | Tour package booking platform. Server-side pricing in integer centavos, 30-minute price holds, idempotent Stripe Checkout and a replay-safe webhook. 290 automated tests in CI. | Django · PostgreSQL · Redis · Next.js · Stripe |
 | **[Steady](https://steady-system.jcrdev.me)** | Student guidance and counselling platform. Row-level security on every table, trigger-generated live notifications and a 29-check SQL policy suite. | Next.js · Supabase · PostgreSQL · TanStack Query |
+| **[TrailVenture](https://trailventure.jcrdev.me)** | Tour package booking platform. Server-side pricing in integer centavos, 30-minute price holds, idempotent Stripe Checkout and a replay-safe webhook. 290 automated tests in CI. | Django · PostgreSQL · Redis · Next.js · Stripe |
 | **[Agriova](https://github.com/cjohnramirez/agriova)** | Offline-first farm ledger for Filipino smallholders, in Bisaya and English. Money in integer centavos, transactional writes with a sync outbox, 56dp touch targets for field use. Jest and Maestro tests in CI. In development. | React Native · Expo · SQLite · Drizzle |
 | **[KMB Road Restoration](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5277559)** | Kou–Markowsky–Berman 2-approximation adapted for road restoration. Bound verified on synthetic graphs, Istanbul benchmarks and Cagayan de Oro networks. | Python · QGIS · Steiner trees |
 | **[Identity Systems](https://jcrdev.me/designs)** | Brand guidelines for Enduro Group, Xplore Land & Sea, Al-Bab Initiative, Snap Engineering and Kingmaker Tax Advisors. | Figma · Illustrator · Photoshop |
