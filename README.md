@@ -29,6 +29,7 @@ Cagayan de Oro, Philippines
 
 | Project | Summary | Stack |
 | :-- | :-- | :-- |
+| **[Barangai](https://barangai.jcrdev.me)** | SMS-first AI command center for Mindanao barangay operations in Bisaya, Tagalog, and English. Features an 11-route RBAC prototype with RA 10173 PII redaction, duplicate SMS clustering, and 6 automated tests in CI. In development. | Next.js · TypeScript · Tailwind CSS · Motion |
 | **[Steady](https://steady-system.jcrdev.me)** | Student guidance and counselling platform. Row-level security on every table, trigger-generated live notifications and a 29-check SQL policy suite. | Next.js · Supabase · PostgreSQL · TanStack Query |
 | **[TrailVenture](https://trailventure.jcrdev.me)** | Tour package booking platform. Server-side pricing in integer centavos, 30-minute price holds, idempotent Stripe Checkout and a replay-safe webhook. 290 automated tests in CI. | Django · PostgreSQL · Redis · Next.js · Stripe |
 | **[Agriova](https://github.com/cjohnramirez/agriova)** | Offline-first farm ledger for Filipino smallholders, in Bisaya and English. Money in integer centavos, transactional writes with a sync outbox, 56dp touch targets for field use. Jest and Maestro tests in CI. In development. | React Native · Expo · SQLite · Drizzle |
