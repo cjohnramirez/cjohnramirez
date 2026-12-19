@@ -21,7 +21,7 @@ Cagayan de Oro, Philippines
 
 - **BS Computer Science**, University of Science and Technology of Southern Philippines (USTP-CDO). Dean's List.
 - **Full-stack applications** in Django, Next.js and React Native, covering schema design, APIs, payments, auth, offline sync and UI.
-- **Research** on approximation algorithms for post-disaster road network restoration (SSRN preprint).
+- **Research** on approximation algorithms for post-disaster road network restoration (SSRN preprint), alongside upcoming research on using machine learning models in solving real world problems.
 - **Former Lead Designer and Branding Manager** at Enduro Group, a consulting firm in Dallas, Texas.
 - **Former Intern** at Fresco Greenovations, developing software and hardware solutions for Philippine agriculture.
 
