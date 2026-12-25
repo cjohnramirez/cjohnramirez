@@ -19,38 +19,40 @@ Cagayan de Oro, Philippines
 
 ### About
 
-- **BS Computer Science**, University of Science and Technology of Southern Philippines (USTP-CDO). Dean's List.
-- **Full-stack applications** in Django, Next.js and React Native, covering schema design, APIs, payments, auth, offline sync and UI.
-- **Research** on approximation algorithms for post-disaster road network restoration (SSRN preprint), alongside upcoming research on using machine learning models in solving real world problems.
-- **Former Lead Designer and Branding Manager** at Enduro Group, a consulting firm in Dallas, Texas.
-- **Former Intern** at Fresco Greenovations, developing software and hardware solutions for Philippine agriculture.
+- **BS Computer Science**, USTP-CDO (Dean's List).
+- **Full-stack engineer** building web, mobile, and agentic systems across Django, Next.js, and React Native.
+- **Researcher** in graph approximation algorithms for post-disaster road restoration (SSRN preprint) and applied ML.
+- **Previously** Lead Designer & Branding Manager at Enduro Group (Dallas, TX) and Software/Hardware Intern at Fresco Greenovations.
 
 ### Featured Work
 
 | Project | Summary | Stack |
 | :-- | :-- | :-- |
-| **[Barangai](https://barangai.jcrdev.me)** | SMS-first AI command center for Mindanao barangay operations in Bisaya, Tagalog, and English. Features an 11-route RBAC prototype with RA 10173 PII redaction, duplicate SMS clustering, and 6 automated tests in CI. In development. | Next.js · TypeScript · Tailwind CSS · Motion |
-| **[Steady](https://steady-system.jcrdev.me)** | Student guidance and counselling platform. Row-level security on every table, trigger-generated live notifications and a 29-check SQL policy suite. | Next.js · Supabase · PostgreSQL · TanStack Query |
-| **[TrailVenture](https://trailventure.jcrdev.me)** | Tour package booking platform. Server-side pricing in integer centavos, 30-minute price holds, idempotent Stripe Checkout and a replay-safe webhook. 290 automated tests in CI. | Django · PostgreSQL · Redis · Next.js · Stripe |
-| **[Agriova](https://github.com/cjohnramirez/agriova)** | Offline-first farm ledger for Filipino smallholders, in Bisaya and English. Money in integer centavos, transactional writes with a sync outbox, 56dp touch targets for field use. Jest and Maestro tests in CI. In development. | React Native · Expo · SQLite · Drizzle |
-| **[KMB Road Restoration](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5277559)** | Kou–Markowsky–Berman 2-approximation adapted for road restoration. Bound verified on synthetic graphs, Istanbul benchmarks and Cagayan de Oro networks. | Python · QGIS · Steiner trees |
-| **[Identity Systems](https://jcrdev.me/designs)** | Brand guidelines for Enduro Group, Xplore Land & Sea, Al-Bab Initiative, Snap Engineering and Kingmaker Tax Advisors. | Figma · Illustrator · Photoshop |
+| **[VidPipe](https://github.com/cjohnramirez/vidpipe-shortform)** | Multi-agent pipeline for vertical 3D short-form videos. Four tmux agents handle research, Blender 5.x EEVEE scenes, Edge-TTS voiceovers, and Remotion compositing via a Next.js Mission Control UI. In development. | Python · Blender · Remotion · Next.js |
+| **[Barangai](https://barangai.jcrdev.me)** | SMS-first AI command center for Mindanao barangays (Bisaya, Tagalog, English) with 11-route RBAC, RA 10173 PII redaction, and duplicate SMS clustering. In development. | Next.js · TypeScript · Tailwind CSS · Motion |
+| **[Steady](https://steady-system.jcrdev.me)** | Student guidance and counselling app with full-table RLS, trigger-driven live notifications, and a 29-check SQL policy suite. | Next.js · Supabase · PostgreSQL · TanStack Query |
+| **[TrailVenture](https://trailventure.jcrdev.me)** | Tour booking app with integer-centavo pricing, 30-min price holds, idempotent Stripe Checkout, replay-safe webhooks, and 290 CI tests. | Django · PostgreSQL · Redis · Next.js · Stripe |
+| **[Agriova](https://github.com/cjohnramirez/agriova)** | Offline-first Bisaya/English farm ledger with centavo accounting, transactional sync outbox, 56dp field targets, and Jest/Maestro CI tests. In development. | React Native · Expo · SQLite · Drizzle |
+| **[KMB Road Restoration](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5277559)** | Kou–Markowsky–Berman 2-approximation for road restoration, verified on synthetic graphs, Istanbul benchmarks, and Cagayan de Oro networks. | Python · QGIS · Steiner trees |
+| **[Identity Systems](https://jcrdev.me/designs)** | Brand guidelines for Enduro Group, Xplore Land & Sea, Al-Bab Initiative, Snap Engineering, and Kingmaker Tax Advisors. | Figma · Illustrator · Photoshop |
 
 ### More Projects
 
 | Repository | Summary |
 | :-- | :-- |
 | **[AgriMonitorPH](https://github.com/cjohnramirez/AgriMonitorPH)** | Agricultural supply chain dashboard. |
-| **[Fresco Greenovations Thermal Monitor System](https://github.com/cjohnramirez/fresco-thermal-moisture-proxy)** | Thermistor-based soil moisture modelling, an internship project at Fresco Greenovations, an agritech startup company. |
-| **[PyCalculus](https://github.com/cjohnramirez/PyCalculus)** | Scientific and graphing calculator for derivatives and integrals, built with NumPy, Matplotlib and Tkinter. |
+| **[Fresco Thermal Monitor](https://github.com/cjohnramirez/fresco-thermal-moisture-proxy)** | Thermistor-based soil moisture modelling from my Fresco Greenovations internship. |
+| **[PyCalculus](https://github.com/cjohnramirez/PyCalculus)** | Scientific and graphing calculator for derivatives and integrals (NumPy, Matplotlib, Tkinter). |
 
 ### Currently Building
 
-- **Agriova:** Supabase phone login and sync, then an AI farming assistant, then store release
-- **CRM application** built from scratch on a Django, PostgreSQL and Next.js stack
+- **VidPipe:** Expanding the 4-agent Blender/Remotion short-form pipeline, batch queue automation, and Mission Control dashboard.
+- **Agriova:** Supabase phone login and cloud sync, followed by an AI farming assistant and store release.
+- **CRM:** Custom CRM built from scratch on Django, PostgreSQL, and Next.js.
 
-### Languages
+### Tech Stack
 
+**Languages**<br>
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -60,8 +62,7 @@ Cagayan de Oro, Philippines
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Frameworks & Libraries
-
+**Frameworks & Libraries**<br>
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -73,16 +74,14 @@ Cagayan de Oro, Philippines
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-### Data & Machine Learning
-
+**Data & Machine Learning**<br>
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 
-### Databases & Infrastructure
-
+**Databases & Infrastructure**<br>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -92,8 +91,7 @@ Cagayan de Oro, Philippines
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### Design
-
+**Design**<br>
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Adobe Illustrator](https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
 ![Adobe Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
