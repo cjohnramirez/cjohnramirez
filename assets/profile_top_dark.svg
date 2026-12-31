@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" role="img" aria-label="John Carl Ramirez — Terminal Profile">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" preserveAspectRatio="none" role="img" aria-label="John Carl Ramirez — Terminal Profile">
   <style>
     text, tspan { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13.5px; white-space: pre; }
     .title { fill: #8b949e; font-size: 12px; }
