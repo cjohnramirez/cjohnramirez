@@ -367,24 +367,24 @@ for (const themeName of ['dark', 'light']) {
 }
 
 // ── Helper for Zero-Gap GitHub-Safe <picture> Slices ──────────────────────────
-function pictureSlice(baseName, alt, width, href) {
-  const pic = `<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/${baseName}_dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/${baseName}_light.svg"><img align="left" width="${width}" src="./assets/${baseName}_dark.svg" alt="${alt}"></picture>`;
+function pictureSlice(baseName, alt, width, href, alignLeft = true) {
+  const alignAttr = alignLeft ? ' align="left"' : '';
+  const pic = `<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/${baseName}_dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/${baseName}_light.svg"><img${alignAttr} width="${width}" src="./assets/${baseName}_dark.svg" alt="${alt}"></picture>`;
   return href ? `<a href="${href}">${pic}</a>` : pic;
 }
 
 const profileTerminalHtml = [
-  pictureSlice('profile_top', 'John Carl Ramirez — Terminal Profile', '100%', null),
-  ...PROFILE_LINKS.map((l) => pictureSlice(`profile_link_${l.id}`, l.label, '25%', l.href)),
+  pictureSlice('profile_top', 'John Carl Ramirez — Terminal Profile', '100%', null, true),
+  ...PROFILE_LINKS.map((l) => pictureSlice(`profile_link_${l.id}`, l.label, '25%', l.href, false)),
 ].join('');
 
 const workTerminalHtml = [
-  pictureSlice('work_header', 'Featured Projects Terminal', '100%', null),
-  ...PROJECTS.map((p) => pictureSlice(`work_row_${p.id}`, `${p.name} — ${p.summary}`, '100%', p.href)),
-  pictureSlice('work_footer', 'Projects Terminal Footer', '100%', null),
+  pictureSlice('work_header', 'Featured Projects Terminal', '100%', null, true),
+  ...PROJECTS.map((p) => pictureSlice(`work_row_${p.id}`, `${p.name} — ${p.summary}`, '100%', p.href, true)),
+  pictureSlice('work_footer', 'Projects Terminal Footer', '100%', null, true),
 ].join('');
 
 const readme = `<p align="center">${profileTerminalHtml}</p>
-<br clear="all"><br>
 <p align="center">${workTerminalHtml}</p>
 <br clear="all">
 `;
