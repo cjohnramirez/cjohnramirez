@@ -173,7 +173,7 @@ function renderProfileTop(themeName) {
   const W = 880, H = 390;
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="John Carl Ramirez — Terminal Profile">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="none" role="img" aria-label="John Carl Ramirez — Terminal Profile">
   <style>${baseStyle(t, 13.5)}</style>
 
   <!-- Frame (top rounded, flat bottom to fuse seamlessly with link dock) -->
@@ -248,7 +248,7 @@ function renderProfileLinkSlice(themeName, link, index, total) {
   const leftDivider = isFirst ? '' : `<line x1="0.5" y1="9" x2="0.5" y2="${H - 9}" stroke="${t.border}" stroke-width="1"/>`;
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Open ${esc(link.label)}">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="none" role="img" aria-label="Open ${esc(link.label)}">
   <style>${baseStyle(t, 12.5)}</style>
   <path d="${fillPath}" fill="${t.bar}"/>
   <line x1="${isFirst ? 1 : 0}" y1="0.5" x2="${isLast ? W - 1 : W}" y2="0.5" stroke="${t.border}" stroke-width="1"/>
@@ -264,7 +264,7 @@ function renderWorkHeader(themeName) {
   const t = THEMES[themeName];
   const W = 880, H = 106;
   return `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Featured Projects Terminal Header">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="none" role="img" aria-label="Featured Projects Terminal Header">
   <style>${baseStyle(t, 13.5)}</style>
 
   <path d="M 0.5 ${H} L 0.5 10.5 Q 0.5 0.5 10.5 0.5 L ${W - 10.5} 0.5 Q ${W - 0.5} 0.5 ${W - 0.5} 10.5 L ${W - 0.5} ${H} Z" fill="${t.bg}"/>
@@ -291,60 +291,71 @@ function renderWorkHeader(themeName) {
 `;
 }
 
-// ── Terminal 2: Clickable Project Row (880 x 36) ──────────────────────────────
-function renderWorkRow(themeName, proj, index) {
-  const t = THEMES[themeName];
-  const W = 880, H = 36;
+function renderWorkRowContent(t, proj, index, yOffset, W, rowH) {
   const rowBg = index % 2 === 1 ? t.rowAlt : t.bg;
-
   const isLive = proj.status === 'live';
   const dotClass = isLive ? 'ok' : 'wip';
   const dotChar = isLive ? '✓' : '●';
   const nameClass = proj.href ? 'accent-b' : 'heading';
+  const textY = yOffset + 22.5;
   const linkIcon = proj.href
-    ? `<text x="${W - 24}" y="22.5" text-anchor="end" class="accent">↗</text>`
-    : `<text x="${W - 24}" y="22.5" text-anchor="end" class="dim">·</text>`;
+    ? `<text x="${W - 24}" y="${textY}" text-anchor="end" class="accent">↗</text>`
+    : `<text x="${W - 24}" y="${textY}" text-anchor="end" class="dim">·</text>`;
 
+  return `  <rect x="14" y="${yOffset + 2}" width="${W - 28}" height="${rowH - 4}" rx="4" fill="${rowBg}"/>
+  <text x="24" y="${textY}" class="dim">${esc(proj.perms)}</text>
+  <text x="122" y="${textY}"><tspan class="${dotClass}">${dotChar} </tspan><tspan class="${nameClass}">${esc(proj.name)}</tspan></text>
+  <text x="260" y="${textY}" class="val">${esc(proj.summary)}</text>
+  <text x="634" y="${textY}" class="muted">${esc(proj.stack)}</text>
+  ${linkIcon}`;
+}
+
+// ── Terminal 2: Clickable Project Row (880 x 36) ──────────────────────────────
+function renderWorkRow(themeName, proj, index) {
+  const t = THEMES[themeName];
+  const W = 880, H = 36;
   return `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(proj.name)} — ${esc(proj.summary)}">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="none" role="img" aria-label="${esc(proj.name)} — ${esc(proj.summary)}">
   <style>${baseStyle(t, 13)}</style>
-
-  <!-- Full-bleed background + subtle inset zebra strip -->
   <rect x="0.5" y="0" width="${W - 1}" height="${H}" fill="${t.bg}"/>
-  <rect x="14" y="2" width="${W - 28}" height="${H - 4}" rx="4" fill="${rowBg}"/>
   <line x1="0.5" y1="0" x2="0.5" y2="${H}" stroke="${t.border}" stroke-width="1"/>
   <line x1="${W - 0.5}" y1="0" x2="${W - 0.5}" y2="${H}" stroke="${t.border}" stroke-width="1"/>
-
-  <text x="24" y="22.5" class="dim">${esc(proj.perms)}</text>
-  <text x="122" y="22.5"><tspan class="${dotClass}">${dotChar} </tspan><tspan class="${nameClass}">${esc(proj.name)}</tspan></text>
-  <text x="260" y="22.5" class="val">${esc(proj.summary)}</text>
-  <text x="634" y="22.5" class="muted">${esc(proj.stack)}</text>
-  ${linkIcon}
+${renderWorkRowContent(t, proj, index, 0, W, H)}
 </svg>
 `;
 }
 
-// ── Terminal 2: Projects Footer (880 x 56) ────────────────────────────────────
-function renderWorkFooter(themeName) {
+// ── Terminal 2: Merged Non-Clickable WIP Rows + Footer (single seamless SVG) ─
+function renderWorkWipFooter(themeName, wipProjects, startIndex) {
   const t = THEMES[themeName];
-  const W = 880, H = 56;
+  const W = 880, ROW_H = 36, FOOTER_H = 56;
+  const rowsHeight = wipProjects.length * ROW_H;
+  const H = rowsHeight + FOOTER_H;
+  const rowsMarkup = wipProjects
+    .map((proj, i) => renderWorkRowContent(t, proj, startIndex + i, i * ROW_H, W, ROW_H))
+    .join('\n');
+
   return `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Featured Projects Terminal Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="none" role="img" aria-label="WIP Projects and Terminal Footer">
   <style>${baseStyle(t, 13)}</style>
 
   <path d="M 0.5 0 L ${W - 0.5} 0 L ${W - 0.5} ${H - 10.5} Q ${W - 0.5} ${H - 0.5} ${W - 10.5} ${H - 0.5} L 10.5 ${H - 0.5} Q 0.5 ${H - 0.5} 0.5 ${H - 10.5} Z" fill="${t.bg}"/>
+${rowsMarkup}
   <path d="M 0.5 0 L 0.5 ${H - 10.5} Q 0.5 ${H - 0.5} 10.5 ${H - 0.5} L ${W - 10.5} ${H - 0.5} Q ${W - 0.5} ${H - 0.5} ${W - 0.5} ${H - 10.5} L ${W - 0.5} 0" fill="none" stroke="${t.border}" stroke-width="1"/>
-  <line x1="24" y1="6" x2="${W - 24}" y2="6" stroke="${t.border}" stroke-width="1"/>
+  <line x1="24" y1="${rowsHeight + 6}" x2="${W - 24}" y2="${rowsHeight + 6}" stroke="${t.border}" stroke-width="1"/>
 
-  <text x="24" y="34"><tspan class="prompt">cjohnramirez@cdo</tspan><tspan class="muted">:</tspan><tspan class="accent">~/work</tspan><tspan class="muted">$ </tspan></text>
-  <rect x="212" y="21.5" width="8" height="15" class="cursor"/>
+  <text x="24" y="${rowsHeight + 34}"><tspan class="prompt">cjohnramirez@cdo</tspan><tspan class="muted">:</tspan><tspan class="accent">~/work</tspan><tspan class="muted">$ </tspan></text>
+  <rect x="212" y="${rowsHeight + 21.5}" width="8" height="15" class="cursor"/>
 
-  <text x="${W - 24}" y="34" text-anchor="end"><tspan class="ok">✓</tspan><tspan class="dim"> live   </tspan><tspan class="wip">●</tspan><tspan class="dim"> wip</tspan></text>
+  <text x="${W - 24}" y="${rowsHeight + 34}" text-anchor="end"><tspan class="ok">✓</tspan><tspan class="dim"> live   </tspan><tspan class="wip">●</tspan><tspan class="dim"> wip</tspan></text>
 </svg>
 `;
 }
 
 // ── Clean stale SVGs & Write All Dark & Light SVGs ───────────────────────────
+const linkedProjects = PROJECTS.filter((p) => p.href);
+const unlinkedProjects = PROJECTS.filter((p) => !p.href);
+
 for (const f of fs.readdirSync(ASSETS_DIR)) {
   if (f.endsWith('.svg')) fs.unlinkSync(path.join(ASSETS_DIR, f));
 }
@@ -357,13 +368,16 @@ for (const themeName of ['dark', 'light']) {
     );
   });
   fs.writeFileSync(path.join(ASSETS_DIR, `work_header_${themeName}.svg`), renderWorkHeader(themeName));
-  PROJECTS.forEach((proj, idx) => {
+  linkedProjects.forEach((proj, idx) => {
     fs.writeFileSync(
       path.join(ASSETS_DIR, `work_row_${proj.id}_${themeName}.svg`),
       renderWorkRow(themeName, proj, idx)
     );
   });
-  fs.writeFileSync(path.join(ASSETS_DIR, `work_footer_${themeName}.svg`), renderWorkFooter(themeName));
+  fs.writeFileSync(
+    path.join(ASSETS_DIR, `work_wip_footer_${themeName}.svg`),
+    renderWorkWipFooter(themeName, unlinkedProjects, linkedProjects.length)
+  );
 }
 
 // ── Helper for Zero-Gap GitHub-Safe <picture> Slices ──────────────────────────
@@ -380,8 +394,8 @@ const profileTerminalHtml = [
 
 const workTerminalHtml = [
   pictureSlice('work_header', 'Featured Projects Terminal', '100%', null, true),
-  ...PROJECTS.map((p) => pictureSlice(`work_row_${p.id}`, `${p.name} — ${p.summary}`, '100%', p.href, true)),
-  pictureSlice('work_footer', 'Projects Terminal Footer', '100%', null, true),
+  ...linkedProjects.map((p) => pictureSlice(`work_row_${p.id}`, `${p.name} — ${p.summary}`, '100%', p.href, true)),
+  pictureSlice('work_wip_footer', 'WIP Projects and Terminal Footer', '100%', null, true),
 ].join('');
 
 const readme = `<p align="center">${profileTerminalHtml}</p>

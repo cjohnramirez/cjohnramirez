@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 272" width="880" height="272" preserveAspectRatio="none" role="img" aria-label="WIP Projects and Terminal Footer">
+  <style>
+    text, tspan { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13px; white-space: pre; }
+    .title { fill: #57606a; font-size: 12px; }
+    .ascii { fill: #0969da; }
+    .ascii-dim { fill: #d0d7de; }
+    .prompt { fill: #1a7f37; font-weight: 700; }
+    .cmd { fill: #1f2328; }
+    .heading { fill: #1f2328; font-weight: 700; }
+    .rule { fill: #d0d7de; }
+    .key { fill: #bc4c00; font-weight: 600; }
+    .dots { fill: #afb8c1; }
+    .val { fill: #24292f; }
+    .accent { fill: #0969da; }
+    .accent-b { fill: #0969da; font-weight: 700; }
+    .ok { fill: #1a7f37; }
+    .wip { fill: #9a6700; }
+    .muted { fill: #57606a; }
+    .dim { fill: #8c959f; }
+    .cursor { fill: #0969da; animation: blink 1.1s steps(1, end) infinite; }
+    @keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+  </style>
+
+  <path d="M 0.5 0 L 879.5 0 L 879.5 261.5 Q 879.5 271.5 869.5 271.5 L 10.5 271.5 Q 0.5 271.5 0.5 261.5 Z" fill="#ffffff"/>
+  <rect x="14" y="2" width="852" height="32" rx="4" fill="#ffffff"/>
+  <text x="24" y="22.5" class="dim">drwxr-xr-x</text>
+  <text x="122" y="22.5"><tspan class="wip">● </tspan><tspan class="heading">vidpipe/</tspan></text>
+  <text x="260" y="22.5" class="val">4-agent tmux pipeline for 9:16 3D videos</text>
+  <text x="634" y="22.5" class="muted">tmux · blender · remotion</text>
+  <text x="856" y="22.5" text-anchor="end" class="dim">·</text>
+  <rect x="14" y="38" width="852" height="32" rx="4" fill="#f6f8fa"/>
+  <text x="24" y="58.5" class="dim">drwxr-xr-x</text>
+  <text x="122" y="58.5"><tspan class="wip">● </tspan><tspan class="heading">agriova/</tspan></text>
+  <text x="260" y="58.5" class="val">Offline farm ledger with on-device Llama AI</text>
+  <text x="634" y="58.5" class="muted">expo · sqlite · llama.rn</text>
+  <text x="856" y="58.5" text-anchor="end" class="dim">·</text>
+  <rect x="14" y="74" width="852" height="32" rx="4" fill="#ffffff"/>
+  <text x="24" y="94.5" class="dim">drwxr-xr-x</text>
+  <text x="122" y="94.5"><tspan class="wip">● </tspan><tspan class="heading">trailventure/</tspan></text>
+  <text x="260" y="94.5" class="val">Booking engine with price holds &amp; webhooks</text>
+  <text x="634" y="94.5" class="muted">next.js · django · redis</text>
+  <text x="856" y="94.5" text-anchor="end" class="dim">·</text>
+  <rect x="14" y="110" width="852" height="32" rx="4" fill="#f6f8fa"/>
+  <text x="24" y="130.5" class="dim">drwxr-xr-x</text>
+  <text x="122" y="130.5"><tspan class="wip">● </tspan><tspan class="heading">fresco-labs/</tspan></text>
+  <text x="260" y="130.5" class="val">Grow-bag temp, rain &amp; soil moisture tracker</text>
+  <text x="634" y="130.5" class="muted">next.js · esp32</text>
+  <text x="856" y="130.5" text-anchor="end" class="dim">·</text>
+  <rect x="14" y="146" width="852" height="32" rx="4" fill="#ffffff"/>
+  <text x="24" y="166.5" class="dim">drwxr-xr-x</text>
+  <text x="122" y="166.5"><tspan class="wip">● </tspan><tspan class="heading">crm-system/</tspan></text>
+  <text x="260" y="166.5" class="val">Lead pipelines, activity logs &amp; RBAC CRM</text>
+  <text x="634" y="166.5" class="muted">next.js · pg · rbac</text>
+  <text x="856" y="166.5" text-anchor="end" class="dim">·</text>
+  <rect x="14" y="182" width="852" height="32" rx="4" fill="#f6f8fa"/>
+  <text x="24" y="202.5" class="dim">drwxr-xr-x</text>
+  <text x="122" y="202.5"><tspan class="wip">● </tspan><tspan class="heading">modular-lms/</tspan></text>
+  <text x="260" y="202.5" class="val">Offline-first university LMS &amp; term modules</text>
+  <text x="634" y="202.5" class="muted">next.js · pwa · sync</text>
+  <text x="856" y="202.5" text-anchor="end" class="dim">·</text>
+  <path d="M 0.5 0 L 0.5 261.5 Q 0.5 271.5 10.5 271.5 L 869.5 271.5 Q 879.5 271.5 879.5 261.5 L 879.5 0" fill="none" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="24" y1="222" x2="856" y2="222" stroke="#d0d7de" stroke-width="1"/>
+
+  <text x="24" y="250"><tspan class="prompt">cjohnramirez@cdo</tspan><tspan class="muted">:</tspan><tspan class="accent">~/work</tspan><tspan class="muted">$ </tspan></text>
+  <rect x="212" y="237.5" width="8" height="15" class="cursor"/>
+
+  <text x="856" y="250" text-anchor="end"><tspan class="ok">✓</tspan><tspan class="dim"> live   </tspan><tspan class="wip">●</tspan><tspan class="dim"> wip</tspan></text>
+</svg>
