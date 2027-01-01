@@ -167,10 +167,10 @@ function baseStyle(t, fontSize = 13.5) {
   `;
 }
 
-// ── Terminal 1: Profile Main Body (880 x 390, open bottom edge for link dock) ─
+// ── Terminal 1: Profile Main Body (880 x 408, open bottom edge for link dock) ─
 function renderProfileTop(themeName) {
   const t = THEMES[themeName];
-  const W = 880, H = 390;
+  const W = 880, H = 408;
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" preserveAspectRatio="none" role="img" aria-label="John Carl Ramirez — Terminal Profile">
